@@ -3,7 +3,7 @@ import { SearchOutlined, ClearOutlined } from '@ant-design/icons';
 import { useState, useEffect } from 'react';
 import type { ProductFilters as Filters } from '../../api/products';
 import { getCategories } from '../../api/categories';
-import type { CategoryResponse } from '../../types/product';
+import type { CategoryResponse } from '../../types/category';
 
 interface Props {
   onFilter: (filters: Filters) => void;

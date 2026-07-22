@@ -1,8 +1,4 @@
-export interface CategoryResponse {
-  id: number;
-  name: string;
-  productCount: number;
-}
+import type { CategoryResponse } from './category';
 
 export interface ProductResponse {
   id: number;
@@ -22,10 +18,6 @@ export interface ProductRequest {
   stockMin: number;
   price: number;
   categoryIds: number[];
-}
-
-export interface CategoryRequest {
-  name: string;
 }
 
 export interface PageResponse<T> {

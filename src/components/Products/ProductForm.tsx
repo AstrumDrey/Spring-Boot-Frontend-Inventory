@@ -2,7 +2,8 @@ import { Modal, Form, Input, InputNumber, Select, message } from 'antd';
 import { useEffect, useState } from 'react';
 import { createProduct, updateProduct } from '../../api/products';
 import { getCategories } from '../../api/categories';
-import type { ProductRequest, CategoryResponse } from '../../types/product';
+import type { ProductRequest } from '../../types/product';
+import type { CategoryResponse } from '../../types/category';
 
 interface Props {
   open: boolean;

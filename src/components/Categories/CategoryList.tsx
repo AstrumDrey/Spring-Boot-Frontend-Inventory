@@ -2,7 +2,7 @@ import { Table, Button, Space, Modal, Input, Form, message, Popconfirm } from 'a
 import { EditOutlined, DeleteOutlined, PlusOutlined } from '@ant-design/icons';
 import { useState } from 'react';
 import { createCategory, updateCategory, deleteCategory } from '../../api/categories';
-import type { CategoryResponse } from '../../types/product';
+import type { CategoryResponse } from '../../types/category';
 
 interface Props {
   categories: CategoryResponse[];

@@ -1,5 +1,5 @@
 import apiClient from './client';
-import type { CategoryResponse, CategoryRequest } from '../types/product';
+import type { CategoryResponse, CategoryRequest } from '../types/category';
 
 export const getCategories = async (): Promise<CategoryResponse[]> => {
   const res = await apiClient.get('/categories');

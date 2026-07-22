@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import { message, Typography } from 'antd';
 import CategoryList from '../components/Categories/CategoryList';
 import { getCategories } from '../api/categories';
-import type { CategoryResponse } from '../types/product';
+import type { CategoryResponse } from '../types/category';
 
 export default function CategoriesPage() {
   const [categories, setCategories] = useState<CategoryResponse[]>([]);
