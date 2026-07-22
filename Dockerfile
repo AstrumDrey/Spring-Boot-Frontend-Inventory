@@ -1,3 +1,6 @@
+ARG VITE_API_BASE_URL=https://spring-boot-backend-inventory.onrender.com/api/v1
+ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
+
 FROM node:24-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -16,13 +19,6 @@ server {
 
     location / {
         try_files \$uri \$uri/ /index.html;
-    }
-
-    location /api/ {
-        proxy_pass https://spring-boot-backend-inventory.onrender.com;
-        proxy_ssl_server_name on;
-        proxy_set_header Host \$host;
-        proxy_set_header X-Real-IP \$remote_addr;
     }
 }
 EOF
