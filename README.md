@@ -85,7 +85,7 @@ npm install
 npm run dev
 ```
 
-La aplicación estará disponible en `http://localhost:5173`. Las peticiones a `/api/*` se proxyan automáticamente a `http://localhost:8080`.
+La aplicación estará disponible en `http://localhost:5173`. Las peticiones a `/api/*` hacen proxy automáticamente a `http://localhost:8080`.
 
 ### Build de producción
 
